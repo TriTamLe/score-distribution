@@ -1,0 +1,739 @@
+{
+  "score_bins_description": "Mảng 31 giá trị tương ứng với các mốc điểm từ 30 xuống 0 (30, 29, 28, ..., 0)",
+  "majors": [
+    {
+      "code": "DUT-7420201",
+      "name": "Công nghệ sinh học"
+    },
+    {
+      "code": "DUT-7420201A",
+      "name": "Công nghệ sinh học, chuyên ngành Công nghệ sinh học Y Dược"
+    },
+    {
+      "code": "DUT-7480106",
+      "name": "Kỹ thuật máy tính"
+    },
+    {
+      "code": "DUT-7480118VM",
+      "name": "Chương trình tiên tiến Việt-Mỹ ngành Hệ thống Nhúng và IoT"
+    },
+    {
+      "code": "DUT-7480201",
+      "name": "Công nghệ thông tin (Đặc thù - Hợp tác doanh nghiệp)"
+    },
+    {
+      "code": "DUT-7480201A",
+      "name": "Công nghệ thông tin (ngoại ngữ Nhật)"
+    },
+    {
+      "code": "DUT-7480201B",
+      "name": "Công nghệ thông tin (Đặc thù - Hợp tác doanh nghiệp), chuyên ngành Khoa học dữ liệu và Trí tuệ nhân tạo"
+    },
+    {
+      "code": "DUT-7510105",
+      "name": "Công nghệ kỹ thuật vật liệu xây dựng"
+    },
+    {
+      "code": "DUT-7510202",
+      "name": "Công nghệ chế tạo máy"
+    },
+    {
+      "code": "DUT-7510601",
+      "name": "Quản lý công nghiệp"
+    },
+    {
+      "code": "DUT-7510701",
+      "name": "Công nghệ dầu khí và khai thác dầu"
+    },
+    {
+      "code": "DUT-7520103A",
+      "name": "Kỹ thuật Cơ khí, chuyên ngành Cơ khí động lực"
+    },
+    {
+      "code": "DUT-7520103B",
+      "name": "Kỹ thuật Cơ khí, chuyên ngành Cơ khí hàng không"
+    },
+    {
+      "code": "DUT-7520114",
+      "name": "Kỹ thuật Cơ điện tử"
+    },
+    {
+      "code": "DUT-7520115",
+      "name": "Kỹ thuật nhiệt"
+    },
+    {
+      "code": "DUT-7520115A",
+      "name": "Kỹ thuật nhiệt, chuyên ngành Quản lý Năng lượng"
+    },
+    {
+      "code": "DUT-7520118",
+      "name": "Kỹ thuật hệ thống công nghiệp"
+    },
+    {
+      "code": "DUT-7520122",
+      "name": "Kỹ thuật Tàu thủy"
+    },
+    {
+      "code": "DUT-7520130",
+      "name": "Kỹ thuật ô tô"
+    },
+    {
+      "code": "DUT-7520201",
+      "name": "Kỹ thuật Điện"
+    },
+    {
+      "code": "DUT-7520207",
+      "name": "Kỹ thuật điện tử - viễn thông"
+    },
+    {
+      "code": "DUT-7520207A",
+      "name": "Kỹ thuật Điện tử - Viễn thông, chuyên ngành Vi điện tử - Thiết kế vi mạch"
+    },
+    {
+      "code": "DUT-7520207VM",
+      "name": "Chương trình tiên tiến Việt - Mỹ ngành Kỹ thuật Điện tử viễn thông"
+    },
+    {
+      "code": "DUT-7520216",
+      "name": "Kỹ thuật Điều khiển và Tự động hóa"
+    },
+    {
+      "code": "DUT-7520301",
+      "name": "Kỹ thuật hóa học"
+    },
+    {
+      "code": "DUT-7520320",
+      "name": "Kỹ thuật môi trường"
+    },
+    {
+      "code": "DUT-7540101",
+      "name": "Công nghệ thực phẩm"
+    },
+    {
+      "code": "DUT-7580201",
+      "name": "Kỹ thuật xây dựng, chuyên ngành Xây dựng dân dụng và công nghiệp"
+    },
+    {
+      "code": "DUT-7580201A",
+      "name": "Kỹ thuật xây dựng, chuyên ngành Tin học xây dựng"
+    },
+    {
+      "code": "DUT-7580201B",
+      "name": "Kỹ thuật xây dựng, chuyên ngành Kỹ thuật và quản lý xây dựng đô thị thông minh"
+    },
+    {
+      "code": "DUT-7580201C",
+      "name": "Kỹ thuật xây dựng, chuyên ngành Mô hình thông tin và trí tuệ nhân tạo trong xây dựng"
+    },
+    {
+      "code": "DUT-7580202",
+      "name": "Kỹ thuật xây dựng công trình thủy"
+    },
+    {
+      "code": "DUT-7580205",
+      "name": "Kỹ thuật xây dựng công trình giao thông"
+    },
+    {
+      "code": "DUT-7580205A",
+      "name": "Kỹ thuật xây dựng công trình giao thông, chuyên ngành Xây dựng đường sắt tốc độ cao và đường sắt đô thị"
+    },
+    {
+      "code": "DUT-7580210",
+      "name": "Kỹ thuật cơ sở hạ tầng"
+    },
+    {
+      "code": "DUT-7580301",
+      "name": "Kinh tế xây dựng"
+    },
+    {
+      "code": "DUT-7850101",
+      "name": "Quản lý tài nguyên và môi trường"
+    },
+    {
+      "code": "DUT-7905206",
+      "name": "Chương trình tiên tiến ngành Điện tử viễn thông"
+    },
+    {
+      "code": "DUT-7905216",
+      "name": "Chương trình tiên tiến ngành Hệ thống nhúng"
+    },
+    {
+      "code": "DUT-PFIEV",
+      "name": "Chương trình đào tạo kỹ sư chất lượng cao Việt - Pháp (PFIEV)"
+    }
+  ],
+  "years_data": [
+    {
+      "year": "2022",
+      "values": [
+        0,
+        3,
+        426,
+        4800,
+        7350,
+        13597,
+        19693,
+        25958,
+        31129,
+        35075,
+        36756,
+        34916,
+        30102,
+        23807,
+        18208,
+        12553,
+        8392,
+        5143,
+        3105,
+        1751,
+        857,
+        418,
+        165,
+        63,
+        31,
+        3,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "cutoffs": [
+        {
+          "majorCode": "DUT-7480201",
+          "score": 26.65
+        },
+        {
+          "majorCode": "DUT-7480201B",
+          "score": 26.5
+        },
+        {
+          "majorCode": "DUT-7480201A",
+          "score": 26.1
+        },
+        {
+          "majorCode": "DUT-7480106",
+          "score": 26
+        },
+        {
+          "majorCode": "DUT-7520130",
+          "score": 25.2
+        },
+        {
+          "majorCode": "DUT-7520216",
+          "score": 25.2
+        },
+        {
+          "majorCode": "DUT-7520114",
+          "score": 24.45
+        },
+        {
+          "majorCode": "DUT-7520207",
+          "score": 23.5
+        },
+        {
+          "majorCode": "DUT-7510202",
+          "score": 22.5
+        },
+        {
+          "majorCode": "DUT-7520103B",
+          "score": 22.15
+        },
+        {
+          "majorCode": "DUT-7510601",
+          "score": 21.5
+        },
+        {
+          "majorCode": "DUT-7520201",
+          "score": 21.5
+        },
+        {
+          "majorCode": "DUT-7510701",
+          "score": 20.8
+        },
+        {
+          "majorCode": "DUT-7540101",
+          "score": 19.25
+        },
+        {
+          "majorCode": "DUT-7580301",
+          "score": 19
+        },
+        {
+          "majorCode": "DUT-7580201",
+          "score": 18.1
+        },
+        {
+          "majorCode": "DUT-7520115",
+          "score": 16.45
+        },
+        {
+          "majorCode": "DUT-7905216",
+          "score": 16.16
+        },
+        {
+          "majorCode": "DUT-7905206",
+          "score": 15.86
+        },
+        {
+          "majorCode": "DUT-7510105",
+          "score": 15
+        },
+        {
+          "majorCode": "DUT-7520118",
+          "score": 15
+        },
+        {
+          "majorCode": "DUT-7520122",
+          "score": 15
+        },
+        {
+          "majorCode": "DUT-7580205",
+          "score": 15
+        },
+        {
+          "majorCode": "DUT-7580210",
+          "score": 15
+        },
+        {
+          "majorCode": "DUT-7580202",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "year": "2023",
+      "values": [
+        0,
+        1,
+        262,
+        2642,
+        6689,
+        14191,
+        21103,
+        26988,
+        31939,
+        35189,
+        36386,
+        34660,
+        29702,
+        23912,
+        18134,
+        13036,
+        8873,
+        5566,
+        3287,
+        1757,
+        895,
+        398,
+        170,
+        54,
+        16,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutoffs": [
+        {
+          "majorCode": "DUT-7480201B",
+          "score": 26.45
+        },
+        {
+          "majorCode": "DUT-7480201",
+          "score": 25.86
+        },
+        {
+          "majorCode": "DUT-7480106",
+          "score": 25.45
+        },
+        {
+          "majorCode": "DUT-7520130",
+          "score": 25.05
+        },
+        {
+          "majorCode": "DUT-7520114",
+          "score": 24.55
+        },
+        {
+          "majorCode": "DUT-7520207",
+          "score": 24.05
+        },
+        {
+          "majorCode": "DUT-7420201",
+          "score": 23.33
+        },
+        {
+          "majorCode": "DUT-7520103B",
+          "score": 23.1
+        },
+        {
+          "majorCode": "DUT-7510202",
+          "score": 22.5
+        },
+        {
+          "majorCode": "DUT-7520103A",
+          "score": 22.4
+        },
+        {
+          "majorCode": "DUT-7520201",
+          "score": 22.4
+        },
+        {
+          "majorCode": "DUT-7510601",
+          "score": 22
+        },
+        {
+          "majorCode": "DUT-7510701",
+          "score": 21.75
+        },
+        {
+          "majorCode": "DUT-7520115",
+          "score": 19.25
+        },
+        {
+          "majorCode": "DUT-7580201",
+          "score": 18.6
+        },
+        {
+          "majorCode": "DUT-7580205",
+          "score": 18
+        },
+        {
+          "majorCode": "DUT-7510105",
+          "score": 17
+        },
+        {
+          "majorCode": "DUT-7520118",
+          "score": 17
+        },
+        {
+          "majorCode": "DUT-7520122",
+          "score": 17
+        },
+        {
+          "majorCode": "DUT-7580210",
+          "score": 17
+        },
+        {
+          "majorCode": "DUT-7580202",
+          "score": 17
+        }
+      ]
+    },
+    {
+      "year": "2024",
+      "values": [
+        0,
+        0,
+        193,
+        1927,
+        7559,
+        16541,
+        24804,
+        30813,
+        35464,
+        38408,
+        37587,
+        33921,
+        28498,
+        22563,
+        17360,
+        12809,
+        8879,
+        5747,
+        3385,
+        1735,
+        930,
+        376,
+        149,
+        46,
+        19,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutoffs": [
+        {
+          "majorCode": "DUT-7480201B",
+          "score": 27.11
+        },
+        {
+          "majorCode": "DUT-7480201",
+          "score": 26.1
+        },
+        {
+          "majorCode": "DUT-7480106",
+          "score": 25.82
+        },
+        {
+          "majorCode": "DUT-7520216",
+          "score": 25.3
+        },
+        {
+          "majorCode": "DUT-7520114",
+          "score": 24.93
+        },
+        {
+          "majorCode": "DUT-7520103B",
+          "score": 24.85
+        },
+        {
+          "majorCode": "DUT-7520207",
+          "score": 24.65
+        },
+        {
+          "majorCode": "DUT-7520201",
+          "score": 24.25
+        },
+        {
+          "majorCode": "DUT-7520130",
+          "score": 23.56
+        },
+        {
+          "majorCode": "DUT-7510601",
+          "score": 22.93
+        },
+        {
+          "majorCode": "DUT-7510701",
+          "score": 22.8
+        },
+        {
+          "majorCode": "DUT-7510202",
+          "score": 22.5
+        },
+        {
+          "majorCode": "DUT-7520115",
+          "score": 22.25
+        },
+        {
+          "majorCode": "DUT-7540101",
+          "score": 21.1
+        },
+        {
+          "majorCode": "DUT-7580301",
+          "score": 20.39
+        },
+        {
+          "majorCode": "DUT-7520122",
+          "score": 20.15
+        },
+        {
+          "majorCode": "DUT-7580201",
+          "score": 18.6
+        },
+        {
+          "majorCode": "DUT-7510105",
+          "score": 17.25
+        },
+        {
+          "majorCode": "DUT-7580202",
+          "score": 17.25
+        },
+        {
+          "majorCode": "DUT-7580205",
+          "score": 17.25
+        },
+        {
+          "majorCode": "DUT-7580210",
+          "score": 17.25
+        }
+      ]
+    },
+    {
+      "year": "2025",
+      "values": [
+        0,
+        1,
+        231,
+        1946,
+        2217,
+        3972,
+        6375,
+        8334,
+        10519,
+        12242,
+        13811,
+        14860,
+        15106,
+        14606,
+        12764,
+        11040,
+        8480,
+        5999,
+        3762,
+        2068,
+        1013,
+        375,
+        154,
+        44,
+        9,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutoffs": [
+        {
+          "majorCode": "DUT-7420201",
+          "score": 21.5
+        },
+        {
+          "majorCode": "DUT-7420201A",
+          "score": 23.48
+        },
+        {
+          "majorCode": "DUT-7480106",
+          "score": 25.25
+        },
+        {
+          "majorCode": "DUT-7480118VM",
+          "score": 23.68
+        },
+        {
+          "majorCode": "DUT-7480201",
+          "score": 25.57
+        },
+        {
+          "majorCode": "DUT-7480201A",
+          "score": 22.5
+        },
+        {
+          "majorCode": "DUT-7480201B",
+          "score": 27.2
+        },
+        {
+          "majorCode": "DUT-7510105",
+          "score": 18.85
+        },
+        {
+          "majorCode": "DUT-7510202",
+          "score": 22.5
+        },
+        {
+          "majorCode": "DUT-7510601",
+          "score": 22.93
+        },
+        {
+          "majorCode": "DUT-7510701",
+          "score": 21.35
+        },
+        {
+          "majorCode": "DUT-7520103A",
+          "score": 23.65
+        },
+        {
+          "majorCode": "DUT-7520103B",
+          "score": 23.33
+        },
+        {
+          "majorCode": "DUT-7520114",
+          "score": 24.93
+        },
+        {
+          "majorCode": "DUT-7520115",
+          "score": 22
+        },
+        {
+          "majorCode": "DUT-7520115A",
+          "score": 21
+        },
+        {
+          "majorCode": "DUT-7520118",
+          "score": 21.27
+        },
+        {
+          "majorCode": "DUT-7520122",
+          "score": 19.3
+        },
+        {
+          "majorCode": "DUT-7520130",
+          "score": 23.56
+        },
+        {
+          "majorCode": "DUT-7520201",
+          "score": 23.55
+        },
+        {
+          "majorCode": "DUT-7520207",
+          "score": 24.65
+        },
+        {
+          "majorCode": "DUT-7520207A",
+          "score": 27
+        },
+        {
+          "majorCode": "DUT-7520207VM",
+          "score": 23.09
+        },
+        {
+          "majorCode": "DUT-7520216",
+          "score": 26.13
+        },
+        {
+          "majorCode": "DUT-7520301",
+          "score": 24.17
+        },
+        {
+          "majorCode": "DUT-7520320",
+          "score": 18.1
+        },
+        {
+          "majorCode": "DUT-7540101",
+          "score": 21.1
+        },
+        {
+          "majorCode": "DUT-7580201",
+          "score": 19.5
+        },
+        {
+          "majorCode": "DUT-7580201A",
+          "score": 19.1
+        },
+        {
+          "majorCode": "DUT-7580201B",
+          "score": 19.6
+        },
+        {
+          "majorCode": "DUT-7580201C",
+          "score": 20.25
+        },
+        {
+          "majorCode": "DUT-7580202",
+          "score": 16.5
+        },
+        {
+          "majorCode": "DUT-7580205",
+          "score": 18
+        },
+        {
+          "majorCode": "DUT-7580205A",
+          "score": 17.25
+        },
+        {
+          "majorCode": "DUT-7580210",
+          "score": 18.2
+        },
+        {
+          "majorCode": "DUT-7580301",
+          "score": 20.39
+        },
+        {
+          "majorCode": "DUT-7850101",
+          "score": 19.35
+        },
+        {
+          "majorCode": "DUT-PFIEV",
+          "score": 21.38
+        }
+      ]
+    }
+  ]
+}
